@@ -160,4 +160,8 @@ For more examples on how to use the `terraform-azurerm-launch` module, please re
 
 ## Contributing
 
-We welcome contributions to the `terraform-azurerm-launch` module. Please submit a pull request with your changes, and ensure that your code follows the existing code style and conventions.
+We welcome contributions to the `terraform-azurerm-launch` module.
+
+The following steps apply only to authorized repository collaborators. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/terraform-azurerm-launch/issues).
+
+Please submit a pull request with your changes, and ensure that your code follows the existing code style and conventions.
